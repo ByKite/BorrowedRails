@@ -1,0 +1,4 @@
+<resources>
+    <style name="Theme.SpatialApp" parent="android:Theme.Translucent.NoTitleBar.Fullscreen" />
+    <string name="app_name">借景列车</string>
+</resources>
